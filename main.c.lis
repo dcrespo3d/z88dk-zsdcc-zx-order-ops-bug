@@ -1,0 +1,694 @@
+/tmp/tmpXX2TWfrb.asm:
+     1                          MODULE main_c
+     2                          LINE 0, "main.c"
+main.c:
+                                
+     1                          ;--------------------------------------------------------
+     2                          ; File Created by SDCC : free open source ISO C Compiler
+     3                          ; Version 4.5.0 #15242 (Linux)
+     4                          ;--------------------------------------------------------
+     5                          ; Processed by Z88DK
+     6                          ;--------------------------------------------------------
+     7                          
+     8                          	EXTERN __divschar
+     9                          	EXTERN __divschar_callee
+    10                          	EXTERN __divsint
+    11                          	EXTERN __divsint_callee
+    12                          	EXTERN __divslong
+    13                          	EXTERN __divslong_callee
+    14                          	EXTERN __divslonglong
+    15                          	EXTERN __divslonglong_callee
+    16                          	EXTERN __divsuchar
+    17                          	EXTERN __divsuchar_callee
+    18                          	EXTERN __divuchar
+    19                          	EXTERN __divuchar_callee
+    20                          	EXTERN __divuint
+    21                          	EXTERN __divuint_callee
+    22                          	EXTERN __divulong
+    23                          	EXTERN __divulong_callee
+    24                          	EXTERN __divulonglong
+    25                          	EXTERN __divulonglong_callee
+    26                          	EXTERN __divuschar
+    27                          	EXTERN __divuschar_callee
+    28                          	EXTERN __modschar
+    29                          	EXTERN __modschar_callee
+    30                          	EXTERN __modsint
+    31                          	EXTERN __modsint_callee
+    32                          	EXTERN __modslong
+    33                          	EXTERN __modslong_callee
+    34                          	EXTERN __modslonglong
+    35                          	EXTERN __modslonglong_callee
+    36                          	EXTERN __modsuchar
+    37                          	EXTERN __modsuchar_callee
+    38                          	EXTERN __moduchar
+    39                          	EXTERN __moduchar_callee
+    40                          	EXTERN __moduint
+    41                          	EXTERN __moduint_callee
+    42                          	EXTERN __modulong
+    43                          	EXTERN __modulong_callee
+    44                          	EXTERN __modulonglong
+    45                          	EXTERN __modulonglong_callee
+    46                          	EXTERN __moduschar
+    47                          	EXTERN __moduschar_callee
+    48                          	EXTERN __mulint
+    49                          	EXTERN __mulint_callee
+    50                          	EXTERN __mullong
+    51                          	EXTERN __mullong_callee
+    52                          	EXTERN __mullonglong
+    53                          	EXTERN __mullonglong_callee
+    54                          	EXTERN __mulschar
+    55                          	EXTERN __mulschar_callee
+    56                          	EXTERN __mulsuchar
+    57                          	EXTERN __mulsuchar_callee
+    58                          	EXTERN __muluchar
+    59                          	EXTERN __muluchar_callee
+    60                          	EXTERN __muluschar
+    61                          	EXTERN __muluschar_callee
+    62                          	EXTERN __rlslonglong
+    63                          	EXTERN __rlslonglong_callee
+    64                          	EXTERN __rlulonglong
+    65                          	EXTERN __rlulonglong_callee
+    66                          	EXTERN __rrslonglong
+    67                          	EXTERN __rrslonglong_callee
+    68                          	EXTERN __rrulonglong
+    69                          	EXTERN __rrulonglong_callee
+    70                          	EXTERN ___mulsint2slong
+    71                          	EXTERN ___mulsint2slong_callee
+    72                          	EXTERN ___muluint2ulong
+    73                          	EXTERN ___muluint2ulong_callee
+    74                          	EXTERN ___sdcc_call_hl
+    75                          	EXTERN ___sdcc_call_iy
+    76                          	EXTERN ___sdcc_enter_ix
+    77                          	EXTERN banked_call
+    78                          	EXTERN _banked_ret
+    79                          	EXTERN ___fs2schar
+    80                          	EXTERN ___fs2schar_callee
+    81                          	EXTERN ___fs2sint
+    82                          	EXTERN ___fs2sint_callee
+    83                          	EXTERN ___fs2slong
+    84                          	EXTERN ___fs2slong_callee
+    85                          	EXTERN ___fs2slonglong
+    86                          	EXTERN ___fs2slonglong_callee
+    87                          	EXTERN ___fs2uchar
+    88                          	EXTERN ___fs2uchar_callee
+    89                          	EXTERN ___fs2uint
+    90                          	EXTERN ___fs2uint_callee
+    91                          	EXTERN ___fs2ulong
+    92                          	EXTERN ___fs2ulong_callee
+    93                          	EXTERN ___fs2ulonglong
+    94                          	EXTERN ___fs2ulonglong_callee
+    95                          	EXTERN ___fsadd
+    96                          	EXTERN ___fsadd_callee
+    97                          	EXTERN ___fsdiv
+    98                          	EXTERN ___fsdiv_callee
+    99                          	EXTERN ___fseq
+   100                          	EXTERN ___fseq_callee
+   101                          	EXTERN ___fsgt
+   102                          	EXTERN ___fsgt_callee
+   103                          	EXTERN ___fslt
+   104                          	EXTERN ___fslt_callee
+   105                          	EXTERN ___fsmul
+   106                          	EXTERN ___fsmul_callee
+   107                          	EXTERN ___fsneq
+   108                          	EXTERN ___fsneq_callee
+   109                          	EXTERN ___fssub
+   110                          	EXTERN ___fssub_callee
+   111                          	EXTERN ___schar2fs
+   112                          	EXTERN ___schar2fs_callee
+   113                          	EXTERN ___sint2fs
+   114                          	EXTERN ___sint2fs_callee
+   115                          	EXTERN ___slong2fs
+   116                          	EXTERN ___slong2fs_callee
+   117                          	EXTERN ___slonglong2fs
+   118                          	EXTERN ___slonglong2fs_callee
+   119                          	EXTERN ___uchar2fs
+   120                          	EXTERN ___uchar2fs_callee
+   121                          	EXTERN ___uint2fs
+   122                          	EXTERN ___uint2fs_callee
+   123                          	EXTERN ___ulong2fs
+   124                          	EXTERN ___ulong2fs_callee
+   125                          	EXTERN ___ulonglong2fs
+   126                          	EXTERN ___ulonglong2fs_callee
+   127                          	EXTERN ____sdcc_2_copy_src_mhl_dst_deix
+   128                          	EXTERN ____sdcc_2_copy_src_mhl_dst_bcix
+   129                          	EXTERN ____sdcc_4_copy_src_mhl_dst_deix
+   130                          	EXTERN ____sdcc_4_copy_src_mhl_dst_bcix
+   131                          	EXTERN ____sdcc_4_copy_src_mhl_dst_mbc
+   132                          	EXTERN ____sdcc_4_ldi_nosave_bc
+   133                          	EXTERN ____sdcc_4_ldi_save_bc
+   134                          	EXTERN ____sdcc_4_push_hlix
+   135                          	EXTERN ____sdcc_4_push_mhl
+   136                          	EXTERN ____sdcc_lib_setmem_hl
+   137                          	EXTERN ____sdcc_ll_add_de_bc_hl
+   138                          	EXTERN ____sdcc_ll_add_de_bc_hlix
+   139                          	EXTERN ____sdcc_ll_add_de_hlix_bc
+   140                          	EXTERN ____sdcc_ll_add_de_hlix_bcix
+   141                          	EXTERN ____sdcc_ll_add_deix_bc_hl
+   142                          	EXTERN ____sdcc_ll_add_deix_hlix
+   143                          	EXTERN ____sdcc_ll_add_hlix_bc_deix
+   144                          	EXTERN ____sdcc_ll_add_hlix_deix_bc
+   145                          	EXTERN ____sdcc_ll_add_hlix_deix_bcix
+   146                          	EXTERN ____sdcc_ll_asr_hlix_a
+   147                          	EXTERN ____sdcc_ll_asr_mbc_a
+   148                          	EXTERN ____sdcc_ll_copy_src_de_dst_hlix
+   149                          	EXTERN ____sdcc_ll_copy_src_de_dst_hlsp
+   150                          	EXTERN ____sdcc_ll_copy_src_deix_dst_hl
+   151                          	EXTERN ____sdcc_ll_copy_src_deix_dst_hlix
+   152                          	EXTERN ____sdcc_ll_copy_src_deixm_dst_hlsp
+   153                          	EXTERN ____sdcc_ll_copy_src_desp_dst_hlsp
+   154                          	EXTERN ____sdcc_ll_copy_src_hl_dst_de
+   155                          	EXTERN ____sdcc_ll_copy_src_hlsp_dst_de
+   156                          	EXTERN ____sdcc_ll_copy_src_hlsp_dst_deixm
+   157                          	EXTERN ____sdcc_ll_lsl_hlix_a
+   158                          	EXTERN ____sdcc_ll_lsl_mbc_a
+   159                          	EXTERN ____sdcc_ll_lsr_hlix_a
+   160                          	EXTERN ____sdcc_ll_lsr_mbc_a
+   161                          	EXTERN ____sdcc_ll_push_hlix
+   162                          	EXTERN ____sdcc_ll_push_mhl
+   163                          	EXTERN ____sdcc_ll_sub_de_bc_hl
+   164                          	EXTERN ____sdcc_ll_sub_de_bc_hlix
+   165                          	EXTERN ____sdcc_ll_sub_de_hlix_bc
+   166                          	EXTERN ____sdcc_ll_sub_de_hlix_bcix
+   167                          	EXTERN ____sdcc_ll_sub_deix_bc_hl
+   168                          	EXTERN ____sdcc_ll_sub_deix_hlix
+   169                          	EXTERN ____sdcc_ll_sub_hlix_bc_deix
+   170                          	EXTERN ____sdcc_ll_sub_hlix_deix_bc
+   171                          	EXTERN ____sdcc_ll_sub_hlix_deix_bcix
+   172                          	EXTERN ____sdcc_load_debc_deix
+   173                          	EXTERN ____sdcc_load_dehl_deix
+   174                          	EXTERN ____sdcc_load_debc_mhl
+   175                          	EXTERN ____sdcc_load_hlde_mhl
+   176                          	EXTERN ____sdcc_store_dehl_bcix
+   177                          	EXTERN ____sdcc_store_debc_hlix
+   178                          	EXTERN ____sdcc_store_debc_mhl
+   179                          	EXTERN ____sdcc_cpu_pop_ei
+   180                          	EXTERN ____sdcc_cpu_pop_ei_jp
+   181                          	EXTERN ____sdcc_cpu_push_di
+   182                          	EXTERN ____sdcc_outi
+   183                          	EXTERN ____sdcc_outi_128
+   184                          	EXTERN ____sdcc_outi_256
+   185                          	EXTERN ____sdcc_ldi
+   186                          	EXTERN ____sdcc_ldi_128
+   187                          	EXTERN ____sdcc_ldi_256
+   188                          	EXTERN ____sdcc_4_copy_srcd_hlix_dst_deix
+   189                          	EXTERN ____sdcc_4_and_src_mbc_mhl_dst_deix
+   190                          	EXTERN ____sdcc_4_or_src_mbc_mhl_dst_deix
+   191                          	EXTERN ____sdcc_4_xor_src_mbc_mhl_dst_deix
+   192                          	EXTERN ____sdcc_4_or_src_dehl_dst_bcix
+   193                          	EXTERN ____sdcc_4_xor_src_dehl_dst_bcix
+   194                          	EXTERN ____sdcc_4_and_src_dehl_dst_bcix
+   195                          	EXTERN ____sdcc_4_xor_src_mbc_mhl_dst_debc
+   196                          	EXTERN ____sdcc_4_or_src_mbc_mhl_dst_debc
+   197                          	EXTERN ____sdcc_4_and_src_mbc_mhl_dst_debc
+   198                          	EXTERN ____sdcc_4_cpl_src_mhl_dst_debc
+   199                          	EXTERN ____sdcc_4_xor_src_debc_mhl_dst_debc
+   200                          	EXTERN ____sdcc_4_or_src_debc_mhl_dst_debc
+   201                          	EXTERN ____sdcc_4_and_src_debc_mhl_dst_debc
+   202                          	EXTERN ____sdcc_4_and_src_debc_hlix_dst_debc
+   203                          	EXTERN ____sdcc_4_or_src_debc_hlix_dst_debc
+   204                          	EXTERN ____sdcc_4_xor_src_debc_hlix_dst_debc
+   205                          
+   206                          ;--------------------------------------------------------
+   207                          ; Public variables in this module
+   208                          ;--------------------------------------------------------
+   209                          	GLOBAL _main
+   210                          	GLOBAL _find_path_start_WORKING
+   211                          	GLOBAL _find_path_start_FAILING
+   212                          	GLOBAL _tiles
+   213                          	GLOBAL _path_start_j
+   214                          	GLOBAL _path_start_i
+   215                          ;--------------------------------------------------------
+   216                          ; Externals used
+   217                          ;--------------------------------------------------------
+   218                          	GLOBAL _vscanf_unlocked_callee
+   219                          	GLOBAL _vscanf_unlocked
+   220                          	GLOBAL _vprintf_unlocked_callee
+   221                          	GLOBAL _vprintf_unlocked
+   222                          	GLOBAL _vfscanf_unlocked_callee
+   223                          	GLOBAL _vfscanf_unlocked
+   224                          	GLOBAL _vfprintf_unlocked_callee
+   225                          	GLOBAL _vfprintf_unlocked
+   226                          	GLOBAL _ungetc_unlocked_callee
+   227                          	GLOBAL _ungetc_unlocked
+   228                          	GLOBAL _scanf_unlocked
+   229                          	GLOBAL _rewind_unlocked_fastcall
+   230                          	GLOBAL _rewind_unlocked
+   231                          	GLOBAL _puts_unlocked_fastcall
+   232                          	GLOBAL _puts_unlocked
+   233                          	GLOBAL _putchar_unlocked_fastcall
+   234                          	GLOBAL _putchar_unlocked
+   235                          	GLOBAL _putc_unlocked_callee
+   236                          	GLOBAL _putc_unlocked
+   237                          	GLOBAL _printf_unlocked
+   238                          	GLOBAL _gets_unlocked_fastcall
+   239                          	GLOBAL _gets_unlocked
+   240                          	GLOBAL _getline_unlocked_callee
+   241                          	GLOBAL _getline_unlocked
+   242                          	GLOBAL _getdelim_unlocked_callee
+   243                          	GLOBAL _getdelim_unlocked
+   244                          	GLOBAL _getchar_unlocked
+   245                          	GLOBAL _getc_unlocked_fastcall
+   246                          	GLOBAL _getc_unlocked
+   247                          	GLOBAL _fwrite_unlocked_callee
+   248                          	GLOBAL _fwrite_unlocked
+   249                          	GLOBAL _ftell_unlocked_fastcall
+   250                          	GLOBAL _ftell_unlocked
+   251                          	GLOBAL _fsetpos_unlocked_callee
+   252                          	GLOBAL _fsetpos_unlocked
+   253                          	GLOBAL _fseek_unlocked_callee
+   254                          	GLOBAL _fseek_unlocked
+   255                          	GLOBAL _fscanf_unlocked
+   256                          	GLOBAL _freopen_unlocked_callee
+   257                          	GLOBAL _freopen_unlocked
+   258                          	GLOBAL _fread_unlocked_callee
+   259                          	GLOBAL _fread_unlocked
+   260                          	GLOBAL _fputs_unlocked_callee
+   261                          	GLOBAL _fputs_unlocked
+   262                          	GLOBAL _fputc_unlocked_callee
+   263                          	GLOBAL _fputc_unlocked
+   264                          	GLOBAL _fprintf_unlocked
+   265                          	GLOBAL _fileno_unlocked_fastcall
+   266                          	GLOBAL _fileno_unlocked
+   267                          	GLOBAL _fgets_unlocked_callee
+   268                          	GLOBAL _fgets_unlocked
+   269                          	GLOBAL _fgetpos_unlocked_callee
+   270                          	GLOBAL _fgetpos_unlocked
+   271                          	GLOBAL _fgetc_unlocked_fastcall
+   272                          	GLOBAL _fgetc_unlocked
+   273                          	GLOBAL _fflush_unlocked_fastcall
+   274                          	GLOBAL _fflush_unlocked
+   275                          	GLOBAL _ferror_unlocked_fastcall
+   276                          	GLOBAL _ferror_unlocked
+   277                          	GLOBAL _feof_unlocked_fastcall
+   278                          	GLOBAL _feof_unlocked
+   279                          	GLOBAL _fclose_unlocked_fastcall
+   280                          	GLOBAL _fclose_unlocked
+   281                          	GLOBAL _clearerr_unlocked_fastcall
+   282                          	GLOBAL _clearerr_unlocked
+   283                          	GLOBAL _vsscanf_callee
+   284                          	GLOBAL _vsscanf
+   285                          	GLOBAL _vsprintf_callee
+   286                          	GLOBAL _vsprintf
+   287                          	GLOBAL _vsnprintf_callee
+   288                          	GLOBAL _vsnprintf
+   289                          	GLOBAL _vscanf_callee
+   290                          	GLOBAL _vscanf
+   291                          	GLOBAL _vprintf_callee
+   292                          	GLOBAL _vprintf
+   293                          	GLOBAL _vfscanf_callee
+   294                          	GLOBAL _vfscanf
+   295                          	GLOBAL _vfprintf_callee
+   296                          	GLOBAL _vfprintf
+   297                          	GLOBAL _vasprintf_callee
+   298                          	GLOBAL _vasprintf
+   299                          	GLOBAL _ungetc_callee
+   300                          	GLOBAL _ungetc
+   301                          	GLOBAL _sscanf
+   302                          	GLOBAL _sprintf
+   303                          	GLOBAL _snprintf
+   304                          	GLOBAL _scanf
+   305                          	GLOBAL _rewind_fastcall
+   306                          	GLOBAL _rewind
+   307                          	GLOBAL _puts_fastcall
+   308                          	GLOBAL _puts
+   309                          	GLOBAL _putchar_fastcall
+   310                          	GLOBAL _putchar
+   311                          	GLOBAL _putc_callee
+   312                          	GLOBAL _putc
+   313                          	GLOBAL _printf
+   314                          	GLOBAL _perror_fastcall
+   315                          	GLOBAL _perror
+   316                          	GLOBAL _open_memstream_callee
+   317                          	GLOBAL _open_memstream
+   318                          	GLOBAL _obstack_vprintf_callee
+   319                          	GLOBAL _obstack_vprintf
+   320                          	GLOBAL _obstack_printf
+   321                          	GLOBAL _gets_fastcall
+   322                          	GLOBAL _gets
+   323                          	GLOBAL _getline_callee
+   324                          	GLOBAL _getline
+   325                          	GLOBAL _getdelim_callee
+   326                          	GLOBAL _getdelim
+   327                          	GLOBAL _getchar
+   328                          	GLOBAL _getc_fastcall
+   329                          	GLOBAL _getc
+   330                          	GLOBAL _fwrite_callee
+   331                          	GLOBAL _fwrite
+   332                          	GLOBAL _funlockfile_fastcall
+   333                          	GLOBAL _funlockfile
+   334                          	GLOBAL _ftrylockfile_fastcall
+   335                          	GLOBAL _ftrylockfile
+   336                          	GLOBAL _ftell_fastcall
+   337                          	GLOBAL _ftell
+   338                          	GLOBAL _fsetpos_callee
+   339                          	GLOBAL _fsetpos
+   340                          	GLOBAL _fseek_callee
+   341                          	GLOBAL _fseek
+   342                          	GLOBAL _fscanf
+   343                          	GLOBAL _freopen_callee
+   344                          	GLOBAL _freopen
+   345                          	GLOBAL _fread_callee
+   346                          	GLOBAL _fread
+   347                          	GLOBAL _fputs_callee
+   348                          	GLOBAL _fputs
+   349                          	GLOBAL _fputc_callee
+   350                          	GLOBAL _fputc
+   351                          	GLOBAL _fprintf
+   352                          	GLOBAL _fopen_callee
+   353                          	GLOBAL _fopen
+   354                          	GLOBAL _fmemopen_callee
+   355                          	GLOBAL _fmemopen
+   356                          	GLOBAL _flockfile_fastcall
+   357                          	GLOBAL _flockfile
+   358                          	GLOBAL _fileno_fastcall
+   359                          	GLOBAL _fileno
+   360                          	GLOBAL _fgets_callee
+   361                          	GLOBAL _fgets
+   362                          	GLOBAL _fgetpos_callee
+   363                          	GLOBAL _fgetpos
+   364                          	GLOBAL _fgetc_fastcall
+   365                          	GLOBAL _fgetc
+   366                          	GLOBAL _fflush_fastcall
+   367                          	GLOBAL _fflush
+   368                          	GLOBAL _ferror_fastcall
+   369                          	GLOBAL _ferror
+   370                          	GLOBAL _feof_fastcall
+   371                          	GLOBAL _feof
+   372                          	GLOBAL _fdopen_callee
+   373                          	GLOBAL _fdopen
+   374                          	GLOBAL _fclose_fastcall
+   375                          	GLOBAL _fclose
+   376                          	GLOBAL _clearerr_fastcall
+   377                          	GLOBAL _clearerr
+   378                          	GLOBAL _asprintf
+   379                          	GLOBAL __fmemopen__callee
+   380                          	GLOBAL __fmemopen_
+   381                          	GLOBAL _stderr
+   382                          	GLOBAL _stdout
+   383                          	GLOBAL _stdin
+   384                          	GLOBAL __MAX_FOPEN
+   385                          ;--------------------------------------------------------
+   386                          ; special function registers
+   387                          ;--------------------------------------------------------
+   388                          ;--------------------------------------------------------
+   389                          ; ram data
+   390                          ;--------------------------------------------------------
+   391                          	SECTION bss_compiler
+   392                          _path_start_i:
+   393  0000  00                	DEFS 1
+   394                          _path_start_j:
+   395  0001  00                	DEFS 1
+   396                          ;--------------------------------------------------------
+   397                          ; ram data
+   398                          ;--------------------------------------------------------
+   399                          
+   400                          IF 0
+   401                          
+   402                          ; .area _INITIALIZED removed by z88dk
+   403                          
+   404                          _tiles:
+   405                          	DEFS 64
+   406                          
+   407                          ENDIF
+   408                          
+   409                          ;--------------------------------------------------------
+   410                          ; absolute external ram data
+   411                          ;--------------------------------------------------------
+   412                          	SECTION IGNORE
+   413                          ;--------------------------------------------------------
+   414                          ; global & static initialisations
+   415                          ;--------------------------------------------------------
+   416                          	SECTION code_crt_init
+   417                          ;--------------------------------------------------------
+   418                          ; Home
+   419                          ;--------------------------------------------------------
+   420                          	SECTION code_home
+   421                          ;--------------------------------------------------------
+   422                          ; code
+   423                          ;--------------------------------------------------------
+   424                          	SECTION code_compiler
+   425                          ;main.c:43: void find_path_start_FAILING(void)
+   426                          ;	---------------------------------
+   427                          ; Function find_path_start_FAILING
+   428                          ; ---------------------------------
+   429                          _find_path_start_FAILING:
+   430                          ;main.c:46: for (u8 coord = 0; coord < NUM_TILES; coord++) {
+   431  0000  0e00              	ld	c,0x00
+   432  0002  1e00              	ld	e,0x00
+   433                          l_find_path_start_FAILING_00105:
+   434  0004  7b                	ld	a, e
+   435  0005  d640              	sub	a,0x40
+   436  0007  3024              	jr	NC,l_find_path_start_FAILING_00107
+   437                          ;main.c:47: if (tiles[coord] == TILE_START) {
+   438  0009  210000            	ld	hl,_tiles
+   439  000c  1600              	ld	d,0x00
+   440  000e  19                	add	hl, de
+   441  000f  7e                	ld	a, (hl)
+   442  0010  d653              	sub	a,0x53
+   443  0012  2015              	jr	NZ,l_find_path_start_FAILING_00106
+   444                          ;main.c:49: path_start_i = I4COORD(coord);
+   445  0014  79                	ld	a, c
+   446  0015  e60f              	and	a,0x0f
+   447  0017  320000            	ld	(_path_start_i), a
+   448                          ;main.c:50: path_start_j = J4COORD(coord);
+   449  001a  79                	ld	a, c
+   450  001b  07                	rlca
+   451  001c  07                	rlca
+   452  001d  07                	rlca
+   453  001e  07                	rlca
+   454  001f  e60f              	and	a,0x0f
+   455  0021  210100            	ld	hl,_path_start_j
+   456  0024  77                	ld	(hl), a
+   457                          ;main.c:52: tiles[coord] = TILE_EMPTY;
+   458  0025  362d              	ld	(hl),0x2d
+   459                          ;main.c:53: break;
+   460  0027  1804              	jr	l_find_path_start_FAILING_00107
+   461                          l_find_path_start_FAILING_00106:
+   462                          ;main.c:46: for (u8 coord = 0; coord < NUM_TILES; coord++) {
+   463  0029  1c                	inc	e
+   464  002a  4b                	ld	c, e
+   465  002b  18d7              	jr	l_find_path_start_FAILING_00105
+   466                          l_find_path_start_FAILING_00107:
+   467                          ;main.c:56: }
+   468  002d  c9                	ret
+   469                          ;main.c:58: void find_path_start_WORKING(void)
+   470                          ;	---------------------------------
+   471                          ; Function find_path_start_WORKING
+   472                          ; ---------------------------------
+   473                          _find_path_start_WORKING:
+   474                          ;main.c:61: for (u8 coord = 0; coord < NUM_TILES; coord++) {
+   475  002e  0e00              	ld	c,0x00
+   476  0030  1e00              	ld	e,0x00
+   477                          l_find_path_start_WORKING_00105:
+   478  0032  7b                	ld	a, e
+   479  0033  d640              	sub	a,0x40
+   480  0035  3023              	jr	NC,l_find_path_start_WORKING_00107
+   481                          ;main.c:62: if (tiles[coord] == TILE_START) {
+   482  0037  210000            	ld	hl,_tiles
+   483  003a  1600              	ld	d,0x00
+   484  003c  19                	add	hl, de
+   485  003d  7e                	ld	a, (hl)
+   486  003e  d653              	sub	a,0x53
+   487  0040  2014              	jr	NZ,l_find_path_start_WORKING_00106
+   488                          ;main.c:64: tiles[coord] = TILE_EMPTY;
+   489  0042  362d              	ld	(hl),0x2d
+   490                          ;main.c:66: path_start_i = I4COORD(coord);
+   491  0044  79                	ld	a, c
+   492  0045  e60f              	and	a,0x0f
+   493  0047  320000            	ld	(_path_start_i),a
+   494                          ;main.c:67: path_start_j = J4COORD(coord);
+   495  004a  79                	ld	a, c
+   496  004b  07                	rlca
+   497  004c  07                	rlca
+   498  004d  07                	rlca
+   499  004e  07                	rlca
+   500  004f  e60f              	and	a,0x0f
+   501  0051  320100            	ld	(_path_start_j),a
+   502                          ;main.c:68: break;
+   503  0054  1804              	jr	l_find_path_start_WORKING_00107
+   504                          l_find_path_start_WORKING_00106:
+   505                          ;main.c:61: for (u8 coord = 0; coord < NUM_TILES; coord++) {
+   506  0056  1c                	inc	e
+   507  0057  4b                	ld	c, e
+   508  0058  18d8              	jr	l_find_path_start_WORKING_00105
+   509                          l_find_path_start_WORKING_00107:
+   510                          ;main.c:71: }
+   511  005a  c9                	ret
+   512                          ;main.c:73: void main(void)
+   513                          ;	---------------------------------
+   514                          ; Function main
+   515                          ; ---------------------------------
+   516                          _main:
+   517                          ;main.c:77: printf("\n");
+   518  005b  211c00            	ld	hl,___str_12
+   519  005e  e5                	push	hl
+   520  005f  cd0000            	call	_puts
+   521  0062  f1                	pop	af
+   522                          ;main.c:82: find_path_start_FAILING();
+   523  0063  cd0000            	call	_find_path_start_FAILING
+   524                          ;main.c:85: printf("path start: i=%d, j=%d\n", path_start_i, path_start_j);
+   525  0066  3a0100            	ld	a, (_path_start_j)
+   526  0069  5f                	ld	e, a
+   527  006a  1600              	ld	d,0x00
+   528  006c  3a0000            	ld	a, (_path_start_i)
+   529  006f  4f                	ld	c, a
+   530  0070  0600              	ld	b,0x00
+   531  0072  d5                	push	de
+   532  0073  c5                	push	bc
+   533  0074  210100            	ld	hl,___str_5
+   534  0077  e5                	push	hl
+   535  0078  cd0000            	call	_printf
+   536  007b  f1                	pop	af
+   537  007c  f1                	pop	af
+   538                          ;main.c:87: printf("tiles:\n");
+   539  007d  213b00            	ld	hl,___str_13
+   540  0080  e3                	ex	(sp),hl
+   541  0081  cd0000            	call	_puts
+   542  0084  f1                	pop	af
+   543                          ;main.c:88: for (u8 j = 0; j < 4; j++) {
+   544  0085  0e00              	ld	c,0x00
+   545                          l_main_00107:
+   546  0087  79                	ld	a, c
+   547  0088  d604              	sub	a,0x04
+   548  008a  3034              	jr	NC,l_main_00109
+   549                          ;main.c:89: for (u8 i = 0; i < 16; i++) {
+   550  008c  0600              	ld	b,0x00
+   551                          l_main_00104:
+   552  008e  78                	ld	a, b
+   553  008f  d610              	sub	a,0x10
+   554  0091  3020              	jr	NC,l_main_00101
+   555                          ;main.c:90: printf("%c", tiles[j * 16 + i]);
+   556  0093  79                	ld	a, c
+   557  0094  87                	add	a, a
+   558  0095  87                	add	a, a
+   559  0096  87                	add	a, a
+   560  0097  87                	add	a, a
+   561  0098  58                	ld	e, b
+   562  0099  83                	add	a, e
+   563  009a  6f                	ld	l, a
+   564  009b  2600              	ld	h,0x00
+   565  009d  110000            	ld	de,_tiles
+   566  00a0  19                	add	hl, de
+   567  00a1  5e                	ld	e, (hl)
+   568  00a2  1600              	ld	d,0x00
+   569  00a4  c5                	push	bc
+   570  00a5  d5                	push	de
+   571  00a6  211900            	ld	hl,___str_9
+   572  00a9  e5                	push	hl
+   573  00aa  cd0000            	call	_printf
+   574  00ad  f1                	pop	af
+   575  00ae  f1                	pop	af
+   576  00af  c1                	pop	bc
+   577                          ;main.c:89: for (u8 i = 0; i < 16; i++) {
+   578  00b0  04                	inc	b
+   579  00b1  18db              	jr	l_main_00104
+   580                          l_main_00101:
+   581                          ;main.c:92: printf("\n");
+   582  00b3  c5                	push	bc
+   583  00b4  210000            	ld	hl,___str_1
+   584  00b7  e5                	push	hl
+   585  00b8  cd0000            	call	_puts
+   586  00bb  f1                	pop	af
+   587  00bc  c1                	pop	bc
+   588                          ;main.c:88: for (u8 j = 0; j < 4; j++) {
+   589  00bd  0c                	inc	c
+   590  00be  18c7              	jr	l_main_00107
+   591                          l_main_00109:
+   592                          ;main.c:94: }
+   593  00c0  c9                	ret
+   594                          	SECTION rodata_compiler
+   595                          ___str_1:
+   596  0000  00                	DEFB 0x00
+   597                          	SECTION rodata_compiler
+   598                          ___str_5:
+   599  0001  7061746820737461  	DEFM "path start: i=%d, j=%d"
+              72743a20693d2564  
+              2c206a3d2564      
+   600  0017  0a                	DEFB 0x0a
+   601  0018  00                	DEFB 0x00
+   602                          	SECTION rodata_compiler
+   603                          ___str_9:
+   604  0019  2563              	DEFM "%c"
+   605  001b  00                	DEFB 0x00
+   606                          	SECTION rodata_compiler
+   607                          ___str_12:
+   608  001c  0a                	DEFB 0x0a
+   609  001d  7a3838646b2d7a73  	DEFM "z88dk-zsdcc-zx-order-ops-bug"
+              6463632d7a782d6f  
+              726465722d6f7073  
+              2d627567          
+   610  0039  0a                	DEFB 0x0a
+   611  003a  00                	DEFB 0x00
+   612                          	SECTION rodata_compiler
+   613                          ___str_13:
+   614  003b  0a                	DEFB 0x0a
+   615  003c  74696c65733a      	DEFM "tiles:"
+   616  0042  00                	DEFB 0x00
+   617                          	SECTION data_compiler
+   618                          _tiles:
+   619  0000  2d                	DEFB +0x2d
+   620  0001  2d                	DEFB +0x2d
+   621  0002  2d                	DEFB +0x2d
+   622  0003  2d                	DEFB +0x2d
+   623  0004  2d                	DEFB +0x2d
+   624  0005  2d                	DEFB +0x2d
+   625  0006  2d                	DEFB +0x2d
+   626  0007  2d                	DEFB +0x2d
+   627  0008  2d                	DEFB +0x2d
+   628  0009  2d                	DEFB +0x2d
+   629  000a  2d                	DEFB +0x2d
+   630  000b  2d                	DEFB +0x2d
+   631  000c  2d                	DEFB +0x2d
+   632  000d  2d                	DEFB +0x2d
+   633  000e  2d                	DEFB +0x2d
+   634  000f  2d                	DEFB +0x2d
+   635  0010  2d                	DEFB +0x2d
+   636  0011  2d                	DEFB +0x2d
+   637  0012  2d                	DEFB +0x2d
+   638  0013  2d                	DEFB +0x2d
+   639  0014  2d                	DEFB +0x2d
+   640  0015  2d                	DEFB +0x2d
+   641  0016  2d                	DEFB +0x2d
+   642  0017  2d                	DEFB +0x2d
+   643  0018  2d                	DEFB +0x2d
+   644  0019  2d                	DEFB +0x2d
+   645  001a  2d                	DEFB +0x2d
+   646  001b  2d                	DEFB +0x2d
+   647  001c  2d                	DEFB +0x2d
+   648  001d  2d                	DEFB +0x2d
+   649  001e  2d                	DEFB +0x2d
+   650  001f  2d                	DEFB +0x2d
+   651  0020  2d                	DEFB +0x2d
+   652  0021  53                	DEFB +0x53
+   653  0022  2d                	DEFB +0x2d
+   654  0023  2d                	DEFB +0x2d
+   655  0024  2d                	DEFB +0x2d
+   656  0025  2d                	DEFB +0x2d
+   657  0026  2d                	DEFB +0x2d
+   658  0027  2d                	DEFB +0x2d
+   659  0028  2d                	DEFB +0x2d
+   660  0029  2d                	DEFB +0x2d
+   661  002a  2d                	DEFB +0x2d
+   662  002b  2d                	DEFB +0x2d
+   663  002c  2d                	DEFB +0x2d
+   664  002d  2d                	DEFB +0x2d
+   665  002e  2d                	DEFB +0x2d
+   666  002f  2d                	DEFB +0x2d
+   667  0030  2d                	DEFB +0x2d
+   668  0031  2d                	DEFB +0x2d
+   669  0032  2d                	DEFB +0x2d
+   670  0033  2d                	DEFB +0x2d
+   671  0034  2d                	DEFB +0x2d
+   672  0035  2d                	DEFB +0x2d
+   673  0036  2d                	DEFB +0x2d
+   674  0037  2d                	DEFB +0x2d
+   675  0038  2d                	DEFB +0x2d
+   676  0039  2d                	DEFB +0x2d
+   677  003a  2d                	DEFB +0x2d
+   678  003b  2d                	DEFB +0x2d
+   679  003c  2d                	DEFB +0x2d
+   680  003d  2d                	DEFB +0x2d
+   681  003e  2d                	DEFB +0x2d
+   682  003f  2d                	DEFB +0x2d
+   683                          	SECTION IGNORE
+   684                          
